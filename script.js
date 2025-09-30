@@ -15,3 +15,7 @@ class jogador {
             Status: ${this.status ? Ativo : Inativo}`)
     }
 }
+
+let jogador1 = new jogador(1,"Roberto Pistola",578);
+
+console.table(jogador1);
